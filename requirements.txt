@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+python-multipart
+chromadb
+sentence-transformers
+PyPDF2
+python-docx
+openai
+requests
+transformers
+pytest
+httpx
